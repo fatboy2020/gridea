@@ -1,0 +1,204 @@
+<html>
+
+<head>
+    
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content="Gridea Pro 1.3.1">
+<title>使用X-ui面板使用v2ray并使用亚马逊cloudfront加速 | Gridea Pro</title>
+<link rel="shortcut icon" href="/favicon.ico?v=1796443785">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@2.3.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="/styles/main.css">
+<link rel="alternate" type="application/atom+xml" title="使用X-ui面板使用v2ray并使用亚马逊cloudfront加速 | Gridea Pro - Atom Feed" href="/atom.xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700">
+
+
+
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.10.0/katex.min.css">
+    <script src="//cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.5.1/build/highlight.min.js"></script>
+<meta name="description" content="最近因为囊中羞涩，经常使用的机场也到期了，想起来自己之前买过的服务器，这个服务器之买过之后因为价格便宜，所以路线、配置什么的都挺低的，所以就一直闲置，这次就当发挥一下它的价值。 第一步 到GitHub网站上找到x-ui面板的安装脚本项目地址 bash &amp;lt;(curl -Ls https://raw.githubus">
+<link rel="canonical" href="https://blog.nanbeibeibailinlin.top/post/ofuF2IIUd/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用X-ui面板使用v2ray并使用亚马逊cloudfront加速","url":"https://blog.nanbeibeibailinlin.top/post/ofuF2IIUd/","description":"最近因为囊中羞涩，经常使用的机场也到期了，想起来自己之前买过的服务器，这个服务器之买过之后因为价格便宜，所以路线、配置什么的都挺低的，所以就一直闲置，这次就当发挥一下它的价值。 第一步 到GitHub网站上找到x-ui面板的安装脚本项目地址 bash \u0026lt;(curl -Ls https://raw.githubus","datePublished":"2022-11-01T19:05:15+08:00","dateModified":"2022-11-01T19:05:15+08:00","author":{"@type":"Person","name":"Gridea Pro","url":"https://blog.nanbeibeibailinlin.top/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://blog.nanbeibeibailinlin.top/images/avatar.png"},"name":"Gridea Pro"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://blog.nanbeibeibailinlin.top","name":"Gridea Pro","position":1},{"@type":"ListItem","item":"https://blog.nanbeibeibailinlin.top/post/ofuF2IIUd/","name":"使用X-ui面板使用v2ray并使用亚马逊cloudfront加速","position":2}]}</script>
+<meta property="og:title" content="使用X-ui面板使用v2ray并使用亚马逊cloudfront加速">
+<meta property="og:description" content="最近因为囊中羞涩，经常使用的机场也到期了，想起来自己之前买过的服务器，这个服务器之买过之后因为价格便宜，所以路线、配置什么的都挺低的，所以就一直闲置，这次就当发挥一下它的价值。 第一步 到GitHub网站上找到x-ui面板的安装脚本项目地址 bash &amp;lt;(curl -Ls https://raw.githubus">
+<meta property="og:url" content="https://blog.nanbeibeibailinlin.top/post/ofuF2IIUd/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gridea Pro">
+<meta property="og:image" content="https://blog.nanbeibeibailinlin.top/images/avatar.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://blog.nanbeibeibailinlin.top/post/ofuF2IIUd/">
+<meta name="twitter:title" content="使用X-ui面板使用v2ray并使用亚马逊cloudfront加速">
+<meta name="twitter:description" content="最近因为囊中羞涩，经常使用的机场也到期了，想起来自己之前买过的服务器，这个服务器之买过之后因为价格便宜，所以路线、配置什么的都挺低的，所以就一直闲置，这次就当发挥一下它的价值。 第一步 到GitHub网站上找到x-ui面板的安装脚本项目地址 bash &amp;lt;(curl -Ls https://raw.githubus">
+<meta name="twitter:image" content="https://blog.nanbeibeibailinlin.top/images/avatar.png">
+</head>
+
+<body>
+    <div class="main">
+        <div class="main-content">
+            
+<div class="site-header">
+    <a href="/">
+        <img class="avatar" src="/images/avatar.png?v=1796443785" alt="">
+    </a>
+    <h1 class="site-title">
+        Gridea Pro
+    </h1>
+    <p class="site-description">
+        Welcome to Gridea Pro
+    </p>
+    <div class="menu-container">
+        
+        
+        <a href="/" class="menu">
+            首页
+        </a>
+        
+        
+        
+        <a href="/post" class="menu">
+            博客
+        </a>
+        
+        
+        
+        <a href="/memos" class="menu">
+            闪念
+        </a>
+        
+        
+        
+        <a href="/archives" class="menu">
+            归档
+        </a>
+        
+        
+        
+        <a href="/tags" class="menu">
+            标签
+        </a>
+        
+        
+        
+        <a href="/links" class="menu">
+            友链
+        </a>
+        
+        
+        
+        <a href="/post/about" class="menu">
+            关于
+        </a>
+        
+        
+    </div>
+    <div class="social-container">
+        
+        
+        
+        
+        
+    </div>
+</div>
+
+            <div class="post-detail">
+                <article class="post">
+                    <h2 class="post-title">
+                        使用X-ui面板使用v2ray并使用亚马逊cloudfront加速
+                    </h2>
+                    <div class="post-info">
+                        <span>
+                            2022-11-01
+                        </span>
+                        <span>
+                            11 分钟阅读
+                        </span>
+                        
+                        
+                    </div>
+                    
+                    <div class="post-content-wrapper">
+                        <div class="post-content" v-pre>
+                            <div class="output_wrapper" id="output_wrapper_id" style="font-size: 16px; color: rgb(62, 62, 62); line-height: 1.6; word-spacing: 0px; letter-spacing: 0px; font-family: 'Helvetica Neue', Helvetica, 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif; background-image: linear-gradient(90deg, rgba(50, 0, 0, 0.05) 3%, rgba(0, 0, 0, 0) 3%), linear-gradient(360deg, rgba(50, 0, 0, 0.05) 3%, rgba(0, 0, 0, 0) 3%); background-size: 20px 20px; background-position: center center;"><p style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; margin: 1.5em 0px;">最近因为囊中羞涩，经常使用的机场也到期了，想起来自己之前买过的服务器，这个服务器之买过之后因为价格便宜，所以路线、配置什么的都挺低的，所以就一直闲置，这次就当发挥一下它的价值。</p>
+<p style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; margin: 1.5em 0px;"><strong style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px; font-weight: bold;">第一步 到<a href="https://github.com" style="font-size: inherit; line-height: inherit; margin: 0px; padding: 0px; text-decoration: none; color: rgb(30, 107, 184); overflow-wrap: break-word;">GitHub</a>网站上找到x-ui面板的安装脚本</strong><a href="https://github.com/vaxilu/x-ui" style="font-size: inherit; line-height: inherit; margin: 0px; padding: 0px; text-decoration: none; color: rgb(30, 107, 184); overflow-wrap: break-word;">项目地址</a> <br>    bash &lt;(curl -Ls https://raw.githubusercontent.com/vaxilu/x-ui/master/install.sh)
+复制下来之后粘贴到终端，运行之后会提示输入账号和密码以及默认端口号，为了安全建议修改。
+</p><figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://coderfan.net/wp-content/uploads/2021/07/%E5%AE%89%E8%A3%85%E7%BB%93%E6%9E%9C.png" alt="安装界面" title="安装界面" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;">安装界面</figcaption></figure>
+<p style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; margin: 1.5em 0px;"><strong style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px; font-weight: bold;">第二步 在域名管理商添加解析记录，这里以cloudflare为例</strong><br>  </p><figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://coderfan.net/wp-content/uploads/2021/07/A%E8%AE%B0%E5%BD%95.png" alt="cloudflare" title="cloudflare" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;">cloudflare</figcaption></figure><br>  新增A记录，指向vps的ip地址。注意先不要开启代理。<br>  <strong style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px; font-weight: bold;">第三步 然后登录x-ui面板账号和密码就是安装的时候自己设置的，登录之后左边列表有入站列表</strong><br><figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://p0.meituan.net/dpplatform/3aa9ff910b5abe9af7c66c9b17c8112413791.png" alt="" title="" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;"></figcaption></figure><br>点击入站列表后左上角有加号点击就会弹出创建节点的选项。<br><figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://www.imgpp.com/image/j3chA" alt="创建节点" title="创建节点" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;">创建节点</figcaption></figure><br>  <em style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px; font-style: italic;">备注随便填，协议的话，vemess、veless、trojan随便选，端口随机就可以，路径随便输入字母就可以，其它默认但是注意，传输要选ws。tls伪装看你自己选择。接着点添加就可以，这样一个节点就创建完成了。然后复制链接将节点信息导入到v2ray里面就可以，这样就可以浏览谷歌等网站了</em><br><strong style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px; font-weight: bold;">在亚马逊开启CDN，</strong><br>  记得在cloudflare上将域名指向到vps<br>  新注册的亚马逊用户可能用不了cloudfront 可以给亚马逊的客户支持发工单申请开通。<br>  然后创建分配，原站地址填写你指向vps的域名，端口填写创建节点是的端口，由于我没有开启tls所以只使用HTTP就可以了，关闭自动压缩对象，缓存键和源请求更改为Legacy cache settings。往下拉会看到添加证书选项。<br>  <figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://www.imgpp.com/image/j3jeC" alt="" title="" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;"></figcaption></figure> <br>  可以添加一个二级域名进行申请 或者可以将你绑定的vps的域名稍微修改一下比如你绑定的域名是  xx.xx.com 可以在二级域名后随便加一个字符修改后为xx-cdn.xx.com.然后点击申请证书，申请后选择dns验证 点进去后会有value和name的值在域名管理商添加一个cname解析就可以稍微等几十秒证书就会自动申请完成，在申请证书这段时间，可以继续我们的工作，别的配置都不用改，点击创建分配，创建完成后会分配一个域名，在域名管理商那里接着添加一个cname解析，name就是获取证书的那个域名前缀，xx-cdn value就是cloudfront分配给我们的那个域名，接着点击图片箭头所示的编辑按钮<br>  <figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://www.imgpp.com/image/j42R6" alt="" title="" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;"></figcaption></figure><br>  进入之后添加cname解析将带cdn的域名添加到上面,并且把证书添加好，如果证书没显示，点击刷新按钮。<br>  <figure style="font-size: inherit; color: inherit; line-height: inherit; margin: 0px; padding: 0px;"><img src="https://www.imgpp.com/image/j4RZB" alt="" title="" style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; display: block; margin: 0px auto; max-width: 100%;"><figcaption style="line-height: inherit; margin: 0px; padding: 0px; margin-top: 10px; text-align: center; color: rgb(153, 153, 153); font-size: 0.7em;"></figcaption></figure><br>  然后就是等待部署完成，完成后会在状态栏显示时间。<br>  验证的方法就是输入域名后面加上你创建节点输入的路径如：<code style="font-size: inherit; line-height: inherit; overflow-wrap: break-word; padding: 2px 4px; border-radius: 4px; margin: 0px 2px; color: rgb(233, 105, 0); background: rgb(248, 248, 248);">cft-cdn.xx.com/路径</code>返回bad request 就是部署完成 ，客户端配置就是将地址改为cdn域名，开启tls 端口改为443，这样就套好CDN了但是这样是默认分配的线路 速度可能不怎么好，可以像优选cloud flareIP那样优选，但是我嫌麻烦，就直接在本地机器商ping了一下域名，返回给我的是日本节点。把地址改为返回的IP 伪装域名填cdn域名，这样速度就可以了。<p style="font-size: inherit; color: inherit; line-height: inherit; padding: 0px; margin: 1.5em 0px;"></p></div>
+                        </div>
+                        <div class="toc-container">
+                            
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            
+            <div class="next-post">
+                <div class="next">下一篇</div>
+                <a href="/post/sYLHii6qi/">
+                    <h3 class="post-title">
+                        docker安装wordpress开启https
+                    </h3>
+                </a>
+            </div>
+            
+
+            
+
+            
+<div class="site-footer">
+    Powered by Gridea Pro
+    <a class="rss" href="/atom.xml" target="_blank">
+        <i class="ri-rss-line"></i> RSS
+    </a>
+</div>
+
+        </div>
+    </div>
+
+    <script>
+        hljs.initHighlightingOnLoad()
+
+        let mainNavLinks = document.querySelectorAll(".markdownIt-TOC a");
+
+        
+        
+        
+        
+        
+        
+        
+        
+
+        window.addEventListener("scroll", event => {
+            let fromTop = window.scrollY;
+
+            mainNavLinks.forEach((link, index) => {
+                let section = document.getElementById(decodeURI(link.hash).substring(1));
+                let nextSection = null
+                if (mainNavLinks[index + 1]) {
+                    nextSection = document.getElementById(decodeURI(mainNavLinks[index + 1].hash).substring(1));
+                }
+                if (section.offsetTop <= fromTop) {
+                    if (nextSection) {
+                        if (nextSection.offsetTop > fromTop) {
+                            link.classList.add("current");
+                        } else {
+                            link.classList.remove("current");
+                        }
+                    } else {
+                        link.classList.add("current");
+                    }
+                } else {
+                    link.classList.remove("current");
+                }
+            });
+        });
+
+    </script>
+<script>console.log("\n%c ✦ Gridea Pro v1.3.1 %c · Theme: inotes v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+</body>
+
+</html>
